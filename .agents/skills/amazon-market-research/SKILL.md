@@ -6,8 +6,6 @@ description: 用于 Amazon 任意站点与类目的 BSR Excel 市场调研：从
 
 把输入工作簿视为不可覆盖的源文件。全程以“仅改用户授权区域”和“数据可追溯”为优先级。
 
-testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest
-
 ## 强制读取
 
 在读取 `data` 目录中的工作簿后、执行任何属性判断、SellerSprite MCP 查询、统计计算或 Excel 写入前，**必须完整读取** [references/workflow.md](references/workflow.md)。该文档定义了自定义属性询问、字段映射、统计口径、利润输入与完整性校验；不得将其视为可选参考。
