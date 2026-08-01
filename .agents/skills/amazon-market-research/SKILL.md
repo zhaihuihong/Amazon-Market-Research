@@ -6,6 +6,8 @@ description: 用于 Amazon 任意站点与类目的 BSR Excel 市场调研：从
 
 把输入工作簿视为不可覆盖的源文件。全程以“仅改用户授权区域”和“数据可追溯”为优先级。
 
+testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest
+
 ## 强制读取
 
 在读取 `data` 目录中的工作簿后、执行任何属性判断、SellerSprite MCP 查询、统计计算或 Excel 写入前，**必须完整读取** [references/workflow.md](references/workflow.md)。该文档定义了自定义属性询问、字段映射、统计口径、利润输入与完整性校验；不得将其视为可选参考。
@@ -59,7 +61,6 @@ description: 用于 Amazon 任意站点与类目的 BSR Excel 市场调研：从
 2. 竞品池优先保留 `ASIN`、`主图`、`商品链接`、`品牌`、`上架时间`、`细分市场`、`二级属性`、`评分`、`评分数量`、`前台价`、`coupon或折扣`、`成交价`、`月销量`、`月销售额`、`大类BSR`、`小类BSR`。
 3. 选品结论必须区分事实、推断和待验证假设，至少覆盖市场容量、集中度、属性需求、价格带、推荐方向、规避方向、产品定义与验证指标。
 4. 涉及疾病、治疗、感染预防、止痒等敏感功效时，单列合规风险；不得直接作为无证据的首发宣称。
-
 
 #### 3.1 按细分市场生成竞品工作表
 
