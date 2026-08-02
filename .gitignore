@@ -1,0 +1,27 @@
+data/
+output/
+# Codex 临时工作区
+.codex-work/
+.tmp/
+.tmp-*/
+
+# Node 依赖
+node_modules/
+**/node_modules/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Office 临时文件
+~$*
+
+# 环境和密钥
+.env
+.env.*
+*.key
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini

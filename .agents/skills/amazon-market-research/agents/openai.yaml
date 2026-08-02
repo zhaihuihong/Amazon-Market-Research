@@ -1,4 +1,4 @@
 interface:
   display_name: "Amazon Market Research"
   short_description: "Amazon BSR, competitor, pricing, and profit workflow"
-  default_prompt: "Use $amazon-feminine-wash-selection to research an Amazon category from a BSR workbook in data and save results to output."
+  default_prompt: "Use $amazon-feminine-wash-selection together with $spreadsheets to complete Amazon market research from the BSR workbook in data, automatically validate the spreadsheet runtime, and save the verified result to output."
