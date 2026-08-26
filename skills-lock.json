@@ -12,12 +12,6 @@
       "sourceType": "github",
       "skillPath": "skills/creative/humanizer/SKILL.md",
       "computedHash": "28733dd7fb89656f71fa6ad8753810da635f50a777bd01e9970a963aaa2204b2"
-    },
-    "image-to-svg": {
-      "source": "oaustegard/claude-skills",
-      "sourceType": "github",
-      "skillPath": "image-to-svg/SKILL.md",
-      "computedHash": "adb75ff2d8ab0223ad28c4cfecca3ea0af9ac20138323244315072e377330410"
     }
   }
 }

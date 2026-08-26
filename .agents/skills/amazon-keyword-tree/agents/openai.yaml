@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Keyword Tree"
+  short_description: "整合 Amazon 关键词流量并构建经确认的语义关系树"
+  default_prompt: "使用 $amazon-keyword-tree 整合 Amazon 关键词表，先交付词根确认前工作簿并等待确认，再生成经过校验的最终关键词关系树。"

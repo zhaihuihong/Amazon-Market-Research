@@ -1,27 +1,15 @@
-data/
-output/
-# Codex 临时工作区
-.codex-work/
-.tmp/
-.tmp-*/
+/data/
+/output/
+/outputs/
 
-# Node 依赖
-node_modules/
+/.codex-work/
+/.tmp/
+/.tmp-amazon-research/
+/tmp/
+/work/
+/skill_staging/
+/scripts/
+
 **/node_modules/
-
-# Python 缓存
-__pycache__/
-*.pyc
-
-# Office 临时文件
-~$*
-
-# 环境和密钥
-.env
-.env.*
-*.key
-
-# 系统文件
-.DS_Store
-Thumbs.db
-Desktop.ini
+**/__pycache__/
+*.py[cod]
