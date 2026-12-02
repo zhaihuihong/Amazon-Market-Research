@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Review Analysis"
+  short_description: "导出 Amazon 评论，生成跨 ASIN 工作簿和可点击证据页面"
+  default_prompt: "使用 $amazon-review-analysis 分析这些 Amazon ASIN 的评论，生成中英对照 Excel 和离线证据页面。"

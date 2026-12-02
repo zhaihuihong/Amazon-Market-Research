@@ -1,6 +1,9 @@
 /data/
 /output/
 /outputs/
+/.tmp_review_export/
+/build_competitor.js
+/.agents/skills/amazon-review-analysis/output/
 
 /.codex-work/
 /.tmp/

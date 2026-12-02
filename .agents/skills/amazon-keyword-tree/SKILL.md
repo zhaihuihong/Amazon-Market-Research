@@ -1,5 +1,5 @@
 ---
-name: amazon-keyword-tree
+name: amazon-keyword-tree-old
 description: 将 ABA、SIF、卖家精灵等多个 Amazon 关键词 Excel 数据源整合成经过校验的关键词库和语义关系树。适用于关键词合并、标准化去重、中文搜索意图翻译、ABA 搜索频率排名匹配、SIF 周搜索量换算及卖家精灵月搜索量回退、产品相关性筛选、不相关词整行标红并排除、候选词根分析与用户确认、词根至四级词父子关系、标准化需求标签、待复核状态以及最终 Excel 交付。
 ---
 # Amazon 关键词关系树

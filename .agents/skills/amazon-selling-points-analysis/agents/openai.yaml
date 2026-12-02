@@ -1,4 +1,4 @@
 interface:
-  display_name: "Amazon Selling Points Analysis"
+  display_name: "Amazon Selling Points Analysis Old"
   short_description: "从 ASIN 与评论建立卖点、痛点、机会矩阵及 Listing 建议"
   default_prompt: "使用 $amazon-selling-points-analysis 分析指定 Amazon 站点、类目与 ASIN，生成可追溯的竞品卖点、评论痛点、市场机会和 Listing 写作建议 Excel。"

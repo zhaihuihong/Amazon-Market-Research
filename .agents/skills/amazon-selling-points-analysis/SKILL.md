@@ -1,8 +1,7 @@
 ---
-name: amazon-competitor-listing-analysis
+name: amazon-competitor-listing-analysis-old
 description: 对指定 Amazon 站点、类目和一组竞品 ASIN 执行深度竞品需求分析：优先调用卖家精灵、Amazon 或其他可用数据接口抓取商品详情与分星评论，保留原文和中文翻译，动态建立产品画像、细分市场、卖点与消费者痛点标签，拆分 Feature、Benefit 与 Consumer Value，识别卖点兑现失败、隐藏需求和市场机会，生成带公式、证据链和质量自检的 Excel，并可追加标题、商品亮点和五点描述写作建议。适用于 Amazon 竞品分析、Listing 卖点拆解、评论痛点分析、需求数据库、机会矩阵、新品开发方向、Listing 文案建议或同类 Excel 交付。
 ---
-
 # Amazon 竞品卖点、评论痛点与 Listing 深度分析
 
 ## 目标

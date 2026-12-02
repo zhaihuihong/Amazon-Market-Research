@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>评论证据 · Amazon Review Atlas</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="topbar"><div class="shell topbar-inner"><div class="brand"><span class="brand-icon">✦</span><span>REVIEW ATLAS</span></div><a class="topbar-link" id="backTop" href="index.html">返回总览 ↗</a></div></header>
+  <main class="shell detail-main">
+    <a class="back-link" id="backLink" href="index.html">← 返回分类统计</a>
+    <section class="detail-hero"><div class="eyebrow" id="detailDimension"></div><h1 id="detailTitle"></h1><p id="detailDescription"></p><div class="detail-stats"><strong id="matchCount"></strong><span id="matchShare"></span><span id="baseCount"></span></div></section>
+    <div class="evidence-note" id="evidenceNote"></div>
+    <div class="detail-toolbar"><h2>原评论证据</h2><div class="filters"><label>ASIN <select id="asinFilter"></select></label><label>星级 <select id="starFilter"><option value="all">全部星级</option><option value="high">高星 4–5 星</option><option value="low">低星 1–3 星</option></select></label></div></div>
+    <div id="reviewList" class="review-list"></div><button type="button" class="button load-more" id="loadMore">加载更多评论</button>
+    <footer>红色标记为该分类直接命中的英文原文；“未说明”没有可标记的证据。翻译来自原工作簿。</footer>
+  </main>
+  <script src="data.js"></script><script src="detail.js"></script>
+</body>
+</html>

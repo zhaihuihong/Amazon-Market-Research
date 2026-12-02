@@ -7,6 +7,7 @@
 """
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -39,6 +40,10 @@ def number(value):
 
 
 def workbook_rows(path):
+    if path.suffix.lower() == ".csv":
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            yield path.stem, list(csv.reader(stream))
+        return
     wb = load_workbook(path, read_only=True, data_only=True)
     for ws in wb.worksheets:
         if ws.calculate_dimension() == "A1:A1":
