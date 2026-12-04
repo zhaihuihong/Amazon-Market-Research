@@ -1,3 +1,13 @@
+/*
+!/.agents/
+!/.gitignore
+!/AGENTS.md
+!/skills-lock.json
+
+/.agents/skills/*.zip
+/.agents/**/output/
+/.agents/**/outputs/
+
 /data/
 /output/
 /outputs/
